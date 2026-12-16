@@ -1,0 +1,51 @@
+# Synthetic User Research Platform: design system theme.
+# Light and dark themes are both defined; users switch with the
+# sidebar menu (⋮ → Settings → Theme) or follow their OS preference.
+# Categorical chart order (violet, orange, blue, green, magenta, yellow, aqua,
+# red) is validated for colour-vision deficiency in both modes.
+
+[server]
+headless = true
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+baseRadius = "0.7rem"
+buttonRadius = "0.6rem"
+showWidgetBorder = true
+
+[theme.light]
+primaryColor = "#6a4ce2"
+backgroundColor = "#f6f5fb"
+secondaryBackgroundColor = "#eeecf8"
+textColor = "#1b1830"
+borderColor = "#e3e0f0"
+linkColor = "#5a3fd0"
+dataframeHeaderBackgroundColor = "#f1effa"
+chartCategoricalColors = ["#6a4ce2", "#f47230", "#257de0", "#008a17", "#ee7fac", "#f2a600", "#00b894", "#ec4647"]
+chartSequentialColors = ["#cce3fd", "#b6d5f8", "#9dc8f7", "#84b9f3", "#6aabf1", "#519ced", "#338ced", "#2370cd", "#1757ac", "#0e3d7e"]
+
+[theme.light.sidebar]
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f2fc"
+borderColor = "#ebe8f5"
+
+[theme.dark]
+primaryColor = "#9887ef"
+backgroundColor = "#0f0e1d"
+secondaryBackgroundColor = "#1c1a33"
+textColor = "#ecebf5"
+borderColor = "#2c2950"
+linkColor = "#b3a6f5"
+dataframeHeaderBackgroundColor = "#1c1a33"
+chartCategoricalColors = ["#9887ef", "#e76624", "#338ced", "#0aac23", "#e24d8b", "#d28e05", "#00a888", "#eb6263"]
+chartSequentialColors = ["#0e3d7e", "#0f4a96", "#1757ac", "#1b64be", "#2370cd", "#257de0", "#338ced", "#519ced", "#6aabf1", "#84b9f3"]
+
+[theme.dark.sidebar]
+backgroundColor = "#13112a"
+secondaryBackgroundColor = "#1c1a33"
+borderColor = "#25223f"

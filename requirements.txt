@@ -1,0 +1,11 @@
+streamlit>=1.50,<2
+pandas>=2.2,<4
+plotly>=5.24,<7
+reportlab>=4.0,<5
+# Machine learning (segmentation, conversion model) and statistics (paired t-test).
+# numpy and joblib are installed with scikit-learn.
+scikit-learn>=1.4,<2
+scipy>=1.11,<2
+# Optional: Claude responses and narratives. Every feature falls back to the
+# local rule-based engines when this package or credentials are missing.
+anthropic>=2.21,<3
